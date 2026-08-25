@@ -93,8 +93,8 @@
     </div>
     <div class="card">
       <div class="card-icon">⇧</div>
-      <h3>Promotions that never block</h3>
-      <p>Merge to ship staging; one click for prod. Kargo drives the pipeline, gated on upstream health — and a first promotion works the first time.</p>
+      <h3>Gated promotions</h3>
+      <p>Merge to ship staging; one click for prod. Kargo drives the pipeline, each stage gated on the health of the one before — and rollback is one click too.</p>
     </div>
     <div class="card">
       <div class="card-icon">⌘</div>
@@ -111,6 +111,44 @@
       <h3>A developer UI on vanilla charts</h3>
       <p>Platform engineers curate which values developers see; devs get a clean form and env-scoped variables — no YAML spelunking, and the chart underneath stays plain, unmodified Helm.</p>
     </div>
+  </div>
+</section>
+
+<section class="personas">
+  <h2>Built for both sides of the platform</h2>
+  <div class="persona-grid">
+    <div class="persona">
+      <h3>For developers</h3>
+      <ul>
+        <li>Push code — previews, staging, and prod URLs just appear</li>
+        <li>Configure with a form, not a values file: variables, secrets, and the knobs your platform team chose to expose</li>
+        <li>Status, logs, and diagnostics for every environment in one place — no <code>kubectl</code> required</li>
+      </ul>
+    </div>
+    <div class="persona">
+      <h3>For platform engineers</h3>
+      <ul>
+        <li>Curate the chart catalog and the guardrails; developers self-serve inside them</li>
+        <li>Every action lands as a commit in your gitops repo — reviewable, revertible, auditable</li>
+        <li>One control plane, many clusters: bind each environment to the cluster it belongs on</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="batteries">
+  <div class="batteries-inner">
+    <h2>Batteries included</h2>
+    <ul class="check-grid">
+      <li>One-click rollback to any previous deployment</li>
+      <li>Suspend / resume environments — scale to zero, keep the data</li>
+      <li>Multi-cluster environments from a single control plane</li>
+      <li>SSO (any OIDC provider) with team-based RBAC</li>
+      <li>Local users via one-time invite links — no IdP required</li>
+      <li>Project API tokens for CI</li>
+      <li>Composed apps: many charts, one app, one pipeline</li>
+      <li>Full config export as Helm values — credentials included, sealed for git</li>
+    </ul>
   </div>
 </section>
 
@@ -167,7 +205,7 @@
       <a href="https://github.com/suparcloud/suparship/tree/main/docs">Docs</a>
       <a href="https://github.com/suparcloud/suparship/issues">Issues</a>
     </div>
-    <p class="footer-note">An open-source project by suparCloud · © 2026</p>
+    <p class="footer-note">Open source (AGPL-3.0) · a suparCloud project · © 2026</p>
   </div>
 </footer>
 

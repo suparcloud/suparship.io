@@ -129,6 +129,25 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--teal-s
 .card h3 { font-size: 1.12rem; margin-bottom: 0.5rem; }
 .card p { font-size: 0.96rem; }
 
+/* ── Personas ────────────────────────────────────────────────────────── */
+.personas { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem) clamp(3.5rem, 8vw, 6rem); }
+.personas h2 { text-align: center; font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 2.6rem; }
+.persona-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1.6rem; }
+.persona { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem 1.8rem 1.5rem; background: #fff; border-top: 4px solid var(--blue); }
+.persona + .persona { border-top-color: var(--teal); }
+.persona h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+.persona ul { list-style: none; }
+.persona li { position: relative; padding: 0.45rem 0 0.45rem 1.7rem; font-size: 0.98rem; }
+.persona li::before { content: "→"; position: absolute; left: 0; color: var(--teal); font-weight: 700; }
+
+/* ── Batteries ───────────────────────────────────────────────────────── */
+.batteries { background: linear-gradient(120deg, var(--blue-dark), var(--blue) 55%, #1e8ba0); color: #eaf3fb; }
+.batteries-inner { max-width: 72rem; margin: 0 auto; padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 4vw, 3rem); }
+.batteries h2 { color: #fff; font-size: clamp(1.6rem, 3.2vw, 2.2rem); margin-bottom: 2rem; }
+.check-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 0.7rem 2.5rem; }
+.check-grid li { position: relative; padding-left: 1.8rem; font-size: 1rem; }
+.check-grid li::before { content: "✓"; position: absolute; left: 0; color: var(--teal); font-weight: 700; }
+
 /* ── How it works ────────────────────────────────────────────────────── */
 .how { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: clamp(3.5rem, 8vw, 6rem) clamp(1rem, 4vw, 3rem); }
 .how h2 { text-align: center; font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 3rem; }
