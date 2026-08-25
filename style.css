@@ -116,6 +116,16 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--teal-s
 .stack-strip ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 2.4rem; list-style: none; }
 .stack-strip li { font-family: var(--font-head); font-weight: 600; font-size: 1.05rem; color: var(--ink); opacity: 0.72; }
 
+/* ── Outcomes (decision-maker layer) ─────────────────────────────────── */
+.outcomes { max-width: 72rem; margin: 0 auto; padding: clamp(3.5rem, 8vw, 6rem) clamp(1rem, 4vw, 3rem) 0; }
+.outcomes h2 { text-align: center; font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 2.6rem; }
+.outcome-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2.2rem; }
+.outcome h3 {
+  font-size: 1.25rem; margin-bottom: 0.6rem; padding-top: 0.9rem;
+  border-top: 3px solid; border-image: linear-gradient(90deg, var(--blue), var(--teal)) 1;
+}
+.outcome p { font-size: 1rem; }
+
 /* ── Features ────────────────────────────────────────────────────────── */
 .features { max-width: 72rem; margin: 0 auto; padding: clamp(3.5rem, 8vw, 6rem) clamp(1rem, 4vw, 3rem); }
 .features h2 { text-align: center; font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 3rem; }
