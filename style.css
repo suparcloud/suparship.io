@@ -18,6 +18,11 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+/* Grid/flex children default to min-width:auto, which lets a wide <pre>
+   stretch its column past the viewport and force page-level horizontal
+   scroll on mobile. Zeroing it makes the terminals scroll INSIDE their
+   cards instead. */
+.hero-inner > *, .qs-inner > * { min-width: 0; }
 html { scroll-behavior: smooth; }
 body {
   font-family: var(--font-body);
@@ -186,4 +191,5 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--teal-s
   .hero-inner, .qs-inner { grid-template-columns: 1fr; }
   .nav-links a:not(.btn) { display: none; }
   .footer-note { margin-left: 0; width: 100%; }
+  .term pre { font-size: 0.78rem; }
 }
