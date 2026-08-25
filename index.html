@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>suparship — you push, it ships</title>
+  <meta name="description" content="Vercel-like developer experience for Kubernetes teams. Open source, GitOps-native, built on ArgoCD and Kargo. Bring your own Helm charts; previews, promotions, and secrets come standard." />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:title" content="suparship — you push, it ships" />
+  <meta property="og:description" content="Vercel-like developer experience for Kubernetes teams. Open source, GitOps-native, built on ArgoCD and Kargo." />
+  <meta property="og:image" content="https://suparship.io/assets/logo.png" />
+  <meta property="og:url" content="https://suparship.io" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-brand" href="#top">
+    <img src="assets/logo-icon.png" alt="" width="28" height="28" />
+    <span class="wordmark">supar<span class="accent">ship</span></span>
+  </a>
+  <div class="nav-links">
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#quickstart">Quickstart</a>
+    <a href="https://github.com/suparcloud/suparship/tree/main/docs">Docs</a>
+    <a class="btn btn-ghost" href="https://github.com/suparcloud/suparship">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <img class="hero-logo" src="assets/logo.png" alt="suparship" width="360" />
+      <h1>You push,<br /><span class="accent">it ships.</span></h1>
+      <p class="lede">
+        A Vercel-like developer experience for your own Kubernetes clusters.
+        Open source, GitOps-native, and built on proven CNCF tooling —
+        so a two-person platform team can run a great platform.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quickstart">Get started</a>
+        <a class="btn btn-outline" href="https://github.com/suparcloud/suparship">
+          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          Star on GitHub
+        </a>
+      </div>
+    </div>
+    <div class="hero-term" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><span></span><span></span><span></span></div>
+        <pre><code><span class="t-dim"># developer loop</span>
+<span class="t-p">$</span> git push origin feature/checkout
+<span class="t-ok">✓</span> preview deployed → <span class="t-link">pr-42.shop.preview.acme.dev</span>
+
+<span class="t-p">$</span> gh pr merge 42
+<span class="t-ok">✓</span> staging promoted   <span class="t-dim">main-8c35c2d</span>
+
+<span class="t-dim"># one click in the UI</span>
+<span class="t-ok">✓</span> prod promoted      <span class="t-dim">Kargo · gated on staging health</span></code></pre>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="stack-strip">
+  <p>The golden path, standing on the shoulders of CNCF projects</p>
+  <ul>
+    <li>Kubernetes</li><li>Helm</li><li>Argo CD</li><li>Kargo</li><li>External Secrets</li><li>sealed-secrets</li>
+  </ul>
+</section>
+
+<section class="features" id="features">
+  <h2>Simple like a PaaS. Flexible like Kubernetes.<br />Transparent like GitOps.</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">⎈</div>
+      <h3>Bring your own Helm charts</h3>
+      <p>No golden-cage templates. Any chart from any registry is a suparship app — the platform contract is just a handful of <code>((platform.*))</code> tokens and rendered env objects.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⎇</div>
+      <h3>Preview environments per PR</h3>
+      <p>Every pull request gets its own environment with its own URL, built at the PR's image tag and torn down on merge. Composed apps preview all components together.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⇧</div>
+      <h3>Promotions that never block</h3>
+      <p>Merge to ship staging; one click for prod. Kargo drives the pipeline, gated on upstream health — and a first promotion works the first time.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⌘</div>
+      <h3>GitOps all the way down</h3>
+      <p>Everything suparship does is a commit to your gitops repo, synced by Argo CD. Nothing hidden, nothing imperative — the audit trail is <code>git log</code>.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚿</div>
+      <h3>Secrets done right</h3>
+      <p>HashiCorp Vault or 1Password as the backend; per-cluster read tokens sealed with sealed-secrets and delivered by External Secrets. Developers just name a variable.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⧉</div>
+      <h3>Config as code — credentials included</h3>
+      <p>Export your entire platform config as Helm values with every credential as an encrypted <code>SealedSecret</code>. Commit it; <code>helm upgrade -f</code> rebuilds the platform.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step">
+      <span class="step-n">1</span>
+      <h3>Platform team installs</h3>
+      <p>One Helm install on a cluster with Argo CD + Kargo. Connect the gitops repo, registry, and secrets backend in the UI — then commit the sealed export to git.</p>
+    </div>
+    <div class="step">
+      <span class="step-n">2</span>
+      <h3>Developers bring charts</h3>
+      <p>Create an app from any Helm chart in the template registry. Set variables and secrets in the UI; suparship renders the env objects your chart consumes.</p>
+    </div>
+    <div class="step">
+      <span class="step-n">3</span>
+      <h3>Push. Ship. Promote.</h3>
+      <p>CI pushes an image; the pipeline takes it from there. PRs get previews, merges reach staging, and prod is one gated click away.</p>
+    </div>
+  </div>
+</section>
+
+<section class="quickstart" id="quickstart">
+  <div class="qs-inner">
+    <div class="qs-copy">
+      <h2>Try it in one minute</h2>
+      <p>No cluster needed for a first look — the demo mode runs everything in-process. Or bring up a full local platform (GitOps, CI, previews, promotion) on a kind cluster.</p>
+      <a class="btn btn-primary" href="https://github.com/suparcloud/suparship/blob/main/docs/try-suparship.md">Read the guided tour →</a>
+    </div>
+    <div class="term">
+      <div class="term-bar"><span></span><span></span><span></span></div>
+      <pre><code><span class="t-dim"># quick look — no cluster required</span>
+<span class="t-p">$</span> git clone https://github.com/suparcloud/suparship
+<span class="t-p">$</span> cd suparship && cp .env.example .env
+<span class="t-p">$</span> task dev
+<span class="t-ok">→</span> http://localhost:5173  <span class="t-dim">(admin@local / admin123)</span>
+
+<span class="t-dim"># the real thing — local kind cluster, end to end</span>
+<span class="t-p">$</span> task up && task demo:shipnotes</code></pre>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo-icon.png" alt="" width="24" height="24" />
+      <span class="wordmark wordmark-dark">supar<span class="accent">ship</span></span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/suparcloud/suparship">GitHub</a>
+      <a href="https://github.com/suparcloud/suparship/tree/main/docs">Docs</a>
+      <a href="https://github.com/suparcloud/suparship/issues">Issues</a>
+    </div>
+    <p class="footer-note">An open-source project by suparCloud · © 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
