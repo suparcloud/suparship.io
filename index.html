@@ -132,6 +132,66 @@
   </div>
 </section>
 
+<section class="tour" id="tour">
+  <h2>What your developers see</h2>
+  <p class="tour-lede">From the one-command demo: a React + FastAPI + Postgres app through the whole golden path.</p>
+  <div class="carousel" aria-roledescription="carousel" aria-label="suparship UI tour">
+    <button class="car-btn car-prev" type="button" aria-label="Previous screenshot">&#8592;</button>
+    <div class="car-track" tabindex="0">
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-project.png" alt="suparship project dashboard with app health per environment" loading="eager" /></div>
+      <figcaption><strong>Project dashboard.</strong> Apps with live health per environment and their URLs — what a developer sees when they log in.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-create-app-configure.png" alt="suparship create-app wizard configure step" loading="lazy" /></div>
+      <figcaption><strong>Create an app, end to end.</strong> Pick a template, name the app, configure the component through curated fields — targets, namespace, delivery, variables, all one page.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-developer-values.png" alt="suparship developer values form with curated fields" loading="lazy" /></div>
+      <figcaption><strong>A curated form, not a values dump.</strong> Platform engineers pick which Helm values each chart exposes. Untouched fields keep inheriting; Advanced still shows everything.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-component-advanced.png" alt="suparship advanced values editor with platform tokens" loading="lazy" /></div>
+      <figcaption><strong>The same contract in YAML.</strong> Your override is seeded as commented lines — uncomment to own one. ((platform.*)) tokens wire values to platform-managed objects.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-app-detail.png" alt="suparship app detail: staging to prod pipeline with a live PR preview" loading="lazy" /></div>
+      <figcaption><strong>Each app is a pipeline.</strong> Staging promotes to prod, and the pr-1 badge is a live preview environment from an open pull request.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-previews.png" alt="suparship previews page with a live per-PR environment" loading="lazy" /></div>
+      <figcaption><strong>Every PR gets its own environment.</strong> Built at the PR's image tag, with its own URL and its own database. Merged? It's gone.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-promote.png" alt="suparship promote to prod confirmation" loading="lazy" /></div>
+      <figcaption><strong>Production is one click — and gated.</strong> Promotion re-tags the exact staging release to prod via Kargo. Rollback is one click too.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-vars-secrets-app.png" alt="suparship app variables and secrets with environment scopes" loading="lazy" /></div>
+      <figcaption><strong>Variables & secrets, scoped.</strong> App-level values apply everywhere — with a guardrail reminding you that includes production. Each env and cluster overrides.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-vars-secrets-resolved.png" alt="suparship resolved variables with source attribution" loading="lazy" /></div>
+      <figcaption><strong>See what an env actually gets.</strong> The resolved view merges the whole hierarchy and attributes every key — extended, overridden, or inherited.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-component-variables.png" alt="suparship per-component variable and secret curation" loading="lazy" /></div>
+      <figcaption><strong>Secrets, curated per component.</strong> The database sees exactly the keys it needs, nothing else — nothing sensitive lives in chart values.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="11 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-templates.png" alt="suparship template gallery" loading="lazy" /></div>
+      <figcaption><strong>Any Helm chart is a template.</strong> No golden-cage DSL. Bring your own charts, curate them once, and developers self-serve from the gallery.</figcaption>
+    </figure>
+    <figure class="car-slide" role="group" aria-roledescription="slide" aria-label="12 of 12">
+      <div class="car-frame"><img src="assets/tour/ui-template-overlays.png" alt="suparship template platform overlays with tokens" loading="lazy" /></div>
+      <figcaption><strong>Platform overlays per env and cluster.</strong> Org values layered on any template — with ((platform.*)) tokens and a live effective-values pane. Smaller staging, larger prod.</figcaption>
+    </figure>
+    </div>
+    <button class="car-btn car-next" type="button" aria-label="Next screenshot">&#8594;</button>
+    <div class="car-dots" role="tablist" aria-label="Slides"></div>
+  </div>
+</section>
+
 <section class="personas">
   <h2>Built for both sides of the platform</h2>
   <div class="persona-grid">
@@ -227,5 +287,41 @@
   </div>
 </footer>
 
+
+<script>
+(function () {
+  var track = document.querySelector('.car-track');
+  if (!track) return;
+  var slides = Array.prototype.slice.call(track.children);
+  var dots = document.querySelector('.car-dots');
+  slides.forEach(function (_, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+    b.addEventListener('click', function () { goTo(i); });
+    dots.appendChild(b);
+  });
+  var dotEls = Array.prototype.slice.call(dots.children);
+  function index() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function goTo(i) {
+    i = (i + slides.length) % slides.length;
+    track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+  }
+  function sync() {
+    var i = index();
+    dotEls.forEach(function (d, j) { d.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+  }
+  track.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
+  window.addEventListener('resize', sync);
+  document.querySelector('.car-prev').addEventListener('click', function () { goTo(index() - 1); });
+  document.querySelector('.car-next').addEventListener('click', function () { goTo(index() + 1); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(index() - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); goTo(index() + 1); }
+  });
+  sync();
+})();
+</script>
 </body>
 </html>
