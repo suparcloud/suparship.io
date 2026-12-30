@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 490" fill="none">
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7daccf" opacity=".44"/></pattern>
+    <radialGradient id="fade"><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="edge"><ellipse cx="310" cy="245" rx="362" ry="282" fill="url(#fade)"/></mask>
+    <linearGradient id="blue" x2=".86" y2="1"><stop stop-color="#719fff"/><stop offset="1" stop-color="#2455e2"/></linearGradient>
+    <linearGradient id="edgeBlue"><stop stop-color="#2553d5"/><stop offset=".48" stop-color="#3968f4"/><stop offset=".53" stop-color="#163eb6"/><stop offset="1" stop-color="#2d73f4"/></linearGradient>
+    <linearGradient id="cyan" x2="1" y2=".6"><stop stop-color="#d4ffff"/><stop offset="1" stop-color="#46d5e0"/></linearGradient>
+    <linearGradient id="edgeCyan"><stop stop-color="#58d8ec"/><stop offset=".49" stop-color="#22bdcf"/><stop offset=".53" stop-color="#1196bd"/><stop offset="1" stop-color="#38cbdb"/></linearGradient>
+    <linearGradient id="pearl"><stop stop-color="#eaf4ff"/><stop offset=".48" stop-color="#cddff8"/><stop offset=".53" stop-color="#aac8ef"/><stop offset="1" stop-color="#daebff"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+    <path id="plate" d="M-131 -10 -19 -70 Q0 -80 19 -70 L131 -10 Q149 0 131 10 L19 70 Q0 80 -19 70 L-131 10 Q-149 0 -131 -10Z"/>
+    <path id="rim" d="M-140 0V16Q-140 22 -131 26L-19 86Q0 96 19 86L131 26Q140 22 140 16V0Z"/>
+    <path id="trace" d="M114 117V168Q114 181 126 187L237 244M499 99V163Q499 177 487 183L406 224M124 374V319Q124 306 136 300L232 249M502 394V335Q502 321 490 315L390 263"/>
+  </defs>
+  <rect width="620" height="490" fill="url(#grid)" mask="url(#edge)"/>
+  <g stroke="#96bbeb" stroke-width="1.4"><use href="#trace"/></g>
+  <use href="#trace" stroke="#3d7be4" stroke-width="2" stroke-dasharray="4 6"/>
+  <g fill="#447de4" stroke="#eff7ff" stroke-width="3">
+    <circle cx="128" cy="188" r="6"/><circle cx="487" cy="183" r="6"/><circle cx="137" cy="300" r="6"/><circle cx="490" cy="315" r="6"/>
+  </g>
+  <g transform="translate(310 290)">
+    <use href="#plate" y="35" fill="#1255ce" opacity=".3" filter="url(#shadow)"/>
+    <use href="#rim" fill="url(#edgeBlue)"/><use href="#plate" fill="url(#blue)" stroke="#98cbff" stroke-width="1.5"/>
+    <use href="#plate" transform="translate(0 -21) scale(.92)" fill="#1233ae" opacity=".52" filter="url(#shadow)"/>
+    <g transform="translate(0 -46)"><use href="#rim" fill="url(#edgeCyan)"/><use href="#plate" fill="url(#cyan)" stroke="#d6ffff" stroke-width="2"/></g>
+    <use href="#plate" transform="translate(0 -63) scale(.92)" fill="#1267ac" opacity=".33" filter="url(#shadow)"/>
+    <g transform="translate(0 -92)"><use href="#rim" fill="url(#pearl)"/><use href="#plate" fill="white" stroke="#bfd7f7" stroke-width="1.4"/>
+      <g transform="matrix(1.04 0 0 .91 -68 -55)" stroke-linecap="round" stroke-width="12">
+        <path d="M34 27L46 20M34 51L66 32M34 75L87 44" stroke="#1764b5"/>
+        <path d="M34 99L107 56M22 107h.01" stroke="#22bfca"/>
+      </g>
+    </g>
+    <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M83 43l.1 0m9 -5h.1m9 -5h.1M83 -3h.1m9 -5h.1m9 -5h.1"/></g>
+  </g>
+</svg>

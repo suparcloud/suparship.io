@@ -1,29 +1,27 @@
 # suparship.io
 
-Static landing page for [suparship](https://github.com/suparcloud/suparship),
-served via GitHub Pages.
-
-## Structure
-
-- `index.html` + `style.css` — the whole site (no build step, no framework)
-- `assets/` — brand logo/wordmark/favicons (derived from the brand delivery;
-  the source of truth for these assets is `suparship/ui/public/`)
-- `CNAME` — custom domain (`suparship.io`)
-- `.nojekyll` — serve files as-is (no Jekyll processing)
-
-## Deploy
-
-1. Push this repository to GitHub (e.g. `suparcloud/suparship.io`).
-2. Repo → Settings → Pages → Source: **Deploy from a branch**, branch
-   `main`, folder `/ (root)`.
-3. Point DNS for `suparship.io` at GitHub Pages (apex `A` records
-   185.199.108.153 / .109. / .110. / .111. and a `www` CNAME to
-   `suparcloud.github.io`), then enable **Enforce HTTPS** once the
-   certificate is issued.
+Static [Suparship homepage](https://suparship.io/) for the 0.2 preview.
+GitHub Pages serves the repository root on `main`. Preview changes on
+`develop`, then fast-forward `main` to publish. Keep `CNAME` and `.nojekyll`.
 
 ## Local preview
 
-```bash
-python3 -m http.server 8000   # then open http://localhost:8000
-```
+Run `python3 -m http.server 8000 --bind 127.0.0.1`, then open
+[localhost:8000](http://localhost:8000). No build step is required.
 
+Check the three tour views, full-size images, keyboard navigation and both
+quickstart modes on narrow and wide screens. The local staging and UI links
+require running the corresponding commands on the visitor's machine.
+
+## Content and assets
+
+- Verify release status against [GitHub releases](https://github.com/suparcloud/suparship/releases)
+  and [the candidate inventory](https://github.com/suparcloud/suparship/blob/develop/docs/release-0.2.md).
+- `assets/workspace/` contains captures of the 0.2 Add service UI with sample
+  data. Use the same project, service and replica count across all views.
+- `assets/platform.svg` illustrates the GitOps workflow. The brand assets
+  come from the Suparship repository's `ui/public/` folder.
+- [Devicon](https://github.com/devicons/devicon) integration icons and
+  [Fontsource](https://fontsource.org/) Latin variable fonts are served locally.
+  License files are included in `assets/icons/` and `assets/fonts/`.
+- `assets/social.png` is a 1200 × 630 capture of the homepage hero.
