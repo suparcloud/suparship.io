@@ -824,3 +824,43 @@ footer .brand img {
     padding: 8px;
   }
 }
+
+.watch {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 20px 44px #0829532e;
+  background: #071f3b;
+  padding: 0;
+  width: 100%;
+}
+.watch img {
+  width: 100%;
+  height: auto;
+}
+.watch strong {
+  display: block;
+  background: #1054d9;
+  color: white;
+  padding: 13px;
+  font-size: 16px;
+}
+.watch:hover strong {
+  background: #093eaa;
+}
+#film {
+  width: min(1100px, 95vw);
+  background: #071f3b;
+  color: white;
+}
+#film button {
+  display: block;
+  margin-left: auto;
+  padding: 10px 18px;
+  color: white;
+}
+#film video {
+  width: 100%;
+  display: block;
+  max-height: 76vh;
+}

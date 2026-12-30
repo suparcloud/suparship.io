@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:01.640
+This is Suparship.
+
+00:00:01.750 --> 00:00:03.980
+Your platform team connects the cluster
+
+00:00:04.000 --> 00:00:06.250
+and registers a Helm chart.
+
+00:00:07.320 --> 00:00:10.100
+As a developer, I open my project,
+
+00:00:10.150 --> 00:00:11.760
+add a service,
+
+00:00:11.870 --> 00:00:13.670
+and pick the web template.
+
+00:00:17.350 --> 00:00:18.585
+select staging,
+
+00:00:18.645 --> 00:00:21.935
+and review the deployment plan
+before creating the service.
+
+00:00:28.000 --> 00:00:29.570
+With GitOps connected,
+
+00:00:29.600 --> 00:00:31.850
+Suparship publishes the configuration to Git.
+
+00:00:32.300 --> 00:00:35.000
+Argo CD syncs that change to the cluster.
+
+00:00:35.280 --> 00:00:38.230
+Then we check whether the workload is healthy.
+
+00:00:40.490 --> 00:00:41.900
+Once it's ready,
+
+00:00:42.080 --> 00:00:44.060
+open the service URL.
+
+00:00:44.350 --> 00:00:46.900
+That's how you check what your users actually see.
+
+00:01:03.380 --> 00:01:05.500
+Want to try it yourself?
+
+00:01:05.770 --> 00:01:08.430
+Run the Shipnotes demo on your laptop
+
+00:01:08.530 --> 00:01:10.030
+with Suparship.

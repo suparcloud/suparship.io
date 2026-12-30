@@ -105,3 +105,14 @@ for (const block of document.querySelectorAll("pre")) {
   };
   block.append(button);
 }
+
+const film = document.querySelector("#film");
+const player = film.querySelector("video");
+document.querySelector(".watch").onclick = () => {
+  film.showModal();
+  player.play().catch(() => {
+    /* Native controls remain available. */
+  });
+};
+film.querySelector("button").onclick = () => film.close();
+film.onclose = () => player.pause();

@@ -24,8 +24,8 @@
     <link rel="canonical" href="https://suparship.io/" />
     <link rel="icon" href="assets/favicon.png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="stylesheet" href="style.css?v=02tour" />
-    <script src="site.js?v=02tour" defer></script>
+    <link rel="stylesheet" href="style.css?v=02film" />
+    <script src="site.js?v=02film" defer></script>
   </head>
   <body id="top">
     <a class="skip" href="#main">Skip to content</a>
@@ -98,32 +98,14 @@
               Open source <b>·</b> Apache 2.0 <b>·</b> Self-hosted
             </div>
           </div>
-          <figure
-            class="diagram"
-            aria-label="Example delivery flow from a Helm template through Git and Argo CD to Kubernetes"
-          >
-            <img src="assets/platform.svg" alt="" width="620" height="490" />
-            <div class="node helm">
-              <img src="assets/icons/helm.svg" alt="" />
-              <div>Helm<small>Web template</small></div>
-            </div>
-            <div class="node git">
-              <img src="assets/icons/git.svg" alt="" />
-              <div>Git<small>Values committed</small></div>
-            </div>
-            <div class="node argo">
-              <img src="assets/icons/argocd.svg" alt="" />
-              <div>
-                Argo CD<small><i></i> Synced</small>
-              </div>
-            </div>
-            <div class="node kube">
-              <img src="assets/icons/kubernetes.svg" alt="" />
-              <div>
-                Kubernetes<small><i></i> Healthy</small>
-              </div>
-            </div>
-          </figure>
+          <button class="watch" aria-label="Watch the 72-second Shipnotes demo">
+            <img
+              width="1920"
+              height="1080"
+              src="assets/demo/poster.jpg"
+              alt=""
+            /><strong>▶ &nbsp; Watch demo &nbsp; · &nbsp; 1:12</strong>
+          </button>
         </div>
       </section>
       <section class="wrap block" id="tour">
@@ -482,6 +464,23 @@ task dev</code></pre>
         ><button id="close" autofocus>Close ×</button>
       </div>
       <div class="pan"><img alt="" /></div>
+    </dialog>
+    <dialog id="film" aria-label="Shipnotes demo">
+      <button autofocus>Close ×</button
+      ><video
+        playsinline
+        controls
+        preload="none"
+        src="assets/demo/shipnotes.mp4"
+      >
+        <track
+          kind="captions"
+          label="English"
+          srclang="en"
+          src="assets/demo/shipnotes.vtt"
+          default
+        />
+      </video>
     </dialog>
   </body>
 </html>
