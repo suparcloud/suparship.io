@@ -299,13 +299,14 @@ h2 {
 }
 .tour {
   grid-template-columns: 34% 61%;
-  margin-top: 48px;
+  margin-top: 24px;
+  align-items: start;
 }
 .steps button {
   display: grid;
   grid-template-columns: 34px 1fr;
   text-align: left;
-  padding: 24px 18px;
+  padding: 16px 14px;
   gap: 8px;
   width: 100%;
   border-left: 3px solid var(--line);
@@ -339,6 +340,7 @@ h3 {
   border-radius: 17px;
 }
 .screen img {
+  width: 100%;
   border-radius: 7px;
   border: 1px solid var(--line);
   cursor: zoom-in;
@@ -373,16 +375,6 @@ dialog {
 dialog img {
   max-height: 86vh;
   object-fit: contain;
-}
-dialog button {
-  position: sticky;
-  top: 0;
-  right: 0;
-  background: white;
-  display: block;
-  padding: 8px 16px;
-  margin-left: auto;
-  font-weight: 650;
 }
 dialog::backdrop {
   background: #081c34cc;
@@ -779,5 +771,56 @@ footer .brand img {
   }
   .columns {
     gap: 28px;
+  }
+}
+.chapters,
+.viewer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chapters {
+  margin-top: 28px;
+}
+.chapters button {
+  border-radius: 22px;
+  padding: 8px 14px;
+  background: #eef5fb;
+  font-size: 14px;
+  font-weight: 600;
+}
+.chapters [aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+}
+.steps button[hidden] {
+  display: none;
+}
+.viewer {
+  padding: 6px;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.viewer button {
+  font-weight: 650;
+  color: var(--blue);
+  padding: 8px;
+}
+.pan {
+  overflow: auto;
+  max-height: 80vh;
+}
+@media (max-width: 650px) {
+  .viewer span {
+    order: 4;
+    width: 100%;
+    text-align: center;
+  }
+  .chapters button {
+    padding: 7px 10px;
+  }
+  .steps button {
+    padding: 8px;
   }
 }

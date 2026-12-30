@@ -24,8 +24,8 @@
     <link rel="canonical" href="https://suparship.io/" />
     <link rel="icon" href="assets/favicon.png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="stylesheet" href="style.css?v=02" />
-    <script src="site.js?v=02" defer></script>
+    <link rel="stylesheet" href="style.css?v=02tour" />
+    <script src="site.js?v=02tour" defer></script>
   </head>
   <body id="top">
     <a class="skip" href="#main">Skip to content</a>
@@ -128,47 +128,181 @@
       </section>
       <section class="wrap block" id="tour">
         <div class="eyebrow">Product tour</div>
-        <h2>From service form to staging</h2>
+        <h2>Explore Shipnotes in Suparship</h2>
+        <div class="chapters" role="group" aria-label="Tour chapters">
+          <button aria-pressed="true" data-chapter="0">Project</button
+          ><button aria-pressed="false" data-chapter="1">Configuration</button
+          ><button aria-pressed="false" data-chapter="2">
+            Previews and releases</button
+          ><button aria-pressed="false" data-chapter="3">Templates</button
+          ><button aria-pressed="false" data-chapter="4">Developer form</button>
+        </div>
         <div class="tour">
           <div class="steps" role="group" aria-label="Select a screenshot">
-            <button aria-pressed="true" data-shot="config">
-              <span>01</span><strong>Configure a service</strong
+            <button data-group="0" data-shot="project" aria-pressed="true">
+              <span>01</span><strong>Meet Shipnotes</strong
               ><small
-                >Choose the web template in Shipnotes. Set the replica count and
-                open Networking to check the port.</small
-              >
-            </button>
-            <button aria-pressed="false" data-shot="values">
-              <span>02</span><strong>Inspect the Helm values</strong
+                >A React frontend, FastAPI service, background worker and
+                Postgres database run together in staging.</small
+              ></button
+            ><button data-group="0" data-shot="worker" aria-pressed="false">
+              <span>02</span><strong>Check worker health</strong
+              ><small
+                >Inspect the running image and ready replica count for the
+                worker in each environment.</small
+              ></button
+            ><button data-group="0" data-shot="logs" aria-pressed="false">
+              <span>03</span><strong>Follow a note</strong
+              ><small
+                >The worker waits for the database schema, then logs the batch
+                size without printing the note.</small
+              ></button
+            ><button
+              hidden
+              data-group="1"
+              data-shot="secrets"
+              aria-pressed="false"
+            >
+              <span>01</span><strong>Variables and secrets</strong
+              ><small
+                >See the database name alongside masked credentials. Check which
+                environments inherit each key.</small
+              ></button
+            ><button
+              hidden
+              data-group="1"
+              data-shot="bulk"
+              aria-pressed="false"
+            >
+              <span>02</span><strong>Add keys in bulk</strong
+              ><small
+                >Paste .env entries or spreadsheet columns. Mark sensitive
+                values as secrets before saving.</small
+              ></button
+            ><button
+              hidden
+              data-group="1"
+              data-shot="compare"
+              aria-pressed="false"
+            >
+              <span>03</span><strong>Compare environments</strong
+              ><small
+                >Choose staging and production to compare saved service values
+                and project variables before copying changes.</small
+              ></button
+            ><button
+              hidden
+              data-group="2"
+              data-shot="previews"
+              aria-pressed="false"
+            >
+              <span>01</span><strong>Open a preview</strong
+              ><small
+                >The demo preview pr-42 starts from staging and runs in its own
+                namespace with a separate database.</small
+              ></button
+            ><button
+              hidden
+              data-group="2"
+              data-shot="notes"
+              aria-pressed="false"
+            >
+              <span>02</span><strong>Try the running app</strong
+              ><small
+                >Post a note in the preview. The worker counts seven words and
+                the frontend displays the result.</small
+              ></button
+            ><button
+              hidden
+              data-group="2"
+              data-shot="releases"
+              aria-pressed="false"
+            >
+              <span>03</span><strong>Check every service</strong
+              ><small
+                >All six pods are ready in staging and the preview. Production
+                has no deployment yet.</small
+              ></button
+            ><button
+              hidden
+              data-group="2"
+              data-shot="promotion"
+              aria-pressed="false"
+            >
+              <span>04</span><strong>Review a promotion</strong
+              ><small
+                >Select the verified staging build and check the target cluster.
+                This tour stops before deploying to production.</small
+              ></button
+            ><button
+              hidden
+              data-group="3"
+              data-shot="templates"
+              aria-pressed="false"
+            >
+              <span>01</span><strong>Browse platform templates</strong
+              ><small
+                >Explore the Helm templates available for web services, workers,
+                databases and scheduled jobs.</small
+              ></button
+            ><button hidden data-group="3" data-shot="add" aria-pressed="false">
+              <span>02</span><strong>Add a service</strong
+              ><small
+                >Choose a workload template and check the staging cluster
+                alongside the four existing services.</small
+              ></button
+            ><button
+              hidden
+              data-group="4"
+              data-shot="config"
+              aria-pressed="false"
+            >
+              <span>01</span><strong>Configure a frontend</strong
+              ><small
+                >In this sample draft, set three replicas and open Networking to
+                check the port.</small
+              ></button
+            ><button
+              hidden
+              data-group="4"
+              data-shot="values"
+              aria-pressed="false"
+            >
+              <span>02</span><strong>Inspect Helm values</strong
               ><small
                 >Switch to YAML to see how the form maps to chart values. Both
                 editors share the same draft.</small
-              >
-            </button>
-            <button aria-pressed="false" data-shot="review">
+              ></button
+            ><button
+              hidden
+              data-group="4"
+              data-shot="review"
+              aria-pressed="false"
+            >
               <span>03</span><strong>Review the deployment</strong
               ><small
-                >Check the service, cluster and replicas before creating the
-                service. With GitOps configured, Suparship publishes the change
-                to Git.</small
+                >Check the service, cluster and replica count before creating
+                the service.</small
               >
             </button>
           </div>
           <figure class="screen">
             <a
-              href="assets/workspace/config.png"
+              href="assets/workspace/project.png"
               aria-label="Enlarge product screenshot"
             >
               <img
                 id="shot"
-                src="assets/workspace/config.png"
-                alt="Configure the Shipnotes frontend with three replicas in staging"
-                width="1370"
-                height="1050"
+                src="assets/workspace/project.png"
+                alt="Shipnotes overview with four healthy staging services"
+                width="1440"
+                height="960"
               />
             </a>
             <figcaption>
-              Suparship 0.2 · Sample project
+              <span id="caption" aria-live="polite"
+                >Shipnotes · Local cluster</span
+              >
               <button id="zoom">Enlarge ↗</button>
             </figcaption>
           </figure>
@@ -342,7 +476,12 @@ task dev</code></pre>
       <a href="https://github.com/suparcloud/suparship">GitHub ↗</a>
     </footer>
     <dialog aria-label="Product screenshot">
-      <button autofocus>Close ×</button><img alt="" />
+      <div class="viewer">
+        <button id="previous">← Previous</button><span aria-live="polite"></span
+        ><button id="next">Next →</button
+        ><button id="close" autofocus>Close ×</button>
+      </div>
+      <div class="pan"><img alt="" /></div>
     </dialog>
   </body>
 </html>

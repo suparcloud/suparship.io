@@ -9,7 +9,7 @@ GitHub Pages serves the repository root on `main`. Preview changes on
 Run `python3 -m http.server 8000 --bind 127.0.0.1`, then open
 [localhost:8000](http://localhost:8000). No build step is required.
 
-Check the three tour views, full-size images, keyboard navigation and both
+Check all five tour chapters, full-size images, keyboard navigation and both
 quickstart modes on narrow and wide screens. The local staging and UI links
 require running the corresponding commands on the visitor's machine.
 
@@ -17,8 +17,12 @@ require running the corresponding commands on the visitor's machine.
 
 - Verify release status against [GitHub releases](https://github.com/suparcloud/suparship/releases)
   and [the candidate inventory](https://github.com/suparcloud/suparship/blob/develop/docs/release-0.2.md).
-- `assets/workspace/` contains captures of the 0.2 Add service UI with sample
-  data. Use the same project, service and replica count across all views.
+- `assets/workspace/` contains 12 captures from a local four-service Shipnotes
+  deployment and three sample form screens (`config`, `values`, `review`).
+  To refresh the cluster screens, run `task demo:shipnotes` on a fresh setup,
+  create a demo preview and post a note. Wait for its word count and healthy
+  staging verification. Keep credentials masked and stop at promotion review.
+  Check every image at full size before publishing.
 - `assets/platform.svg` illustrates the GitOps workflow. The brand assets
   come from the Suparship repository's `ui/public/` folder.
 - [Devicon](https://github.com/devicons/devicon) integration icons and
